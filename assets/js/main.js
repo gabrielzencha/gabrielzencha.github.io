@@ -5,8 +5,8 @@
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   // Pages in blog/ load scripts with "../"; links built here need the same prefix.
-  var script = document.querySelector('script[src$="assets/js/main.js"]');
-  var root = script ? script.getAttribute("src").replace("assets/js/main.js", "") : "";
+  var script = document.querySelector('script[src*="assets/js/main.js"]');
+  var root = script ? script.getAttribute("src").split("assets/js/main.js")[0] : "";
 
   // ---------- Mobile menu (bars <-> times) ----------
   var menuBtn = document.getElementById("mobileMenuBtn");
@@ -116,7 +116,9 @@
   document.querySelectorAll(".pub-links a, .pub-links button").forEach(function (el) {
     if (el.querySelector("i")) return;
     var icon = document.createElement("i");
-    icon.className = "fas " + (ICONS[el.textContent.trim().toLowerCase()] || "fa-arrow-up-right-from-square");
+    var label = el.textContent.trim().toLowerCase();
+    if (!ICONS[label] && /\bdoi\b/.test(label)) label = "doi";
+    icon.className = "fas " + (ICONS[label] || "fa-arrow-up-right-from-square");
     icon.setAttribute("aria-hidden", "true");
     el.insertBefore(icon, el.firstChild);
   });

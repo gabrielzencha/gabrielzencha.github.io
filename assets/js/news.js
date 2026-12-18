@@ -41,7 +41,7 @@ window.NEWS = [
     title: "AfriVox-v2 at Interspeech 2026",
     text: "<em>AfriVox-v2</em>, a domain-verticalized benchmark for in-the-wild African speech recognition, published at <strong>Interspeech 2026</strong>.",
     links: [
-      { label: "Paper", href: "https://www.isca-archive.org/interspeech_2026/awobade26_interspeech.html" },
+      { label: "DOI", href: "https://doi.org/10.21437/Interspeech.2026-3140" },
       { label: "Data", href: "https://huggingface.co/datasets/intronhealth/afrivox-v2" }
     ]
   },
@@ -52,8 +52,8 @@ window.NEWS = [
     title: "Fidel in IJDAR · AfriSwitch preprint",
     text: "<em>Fidel</em>, a large-scale Amharic OCR dataset, accepted to <strong>IJDAR</strong>. <em>AfriSwitch</em> preprint released.",
     links: [
-      { label: "DOI", href: "https://doi.org/10.1007/s10032-026-00593-7" },
-      { label: "arXiv", href: "https://arxiv.org/abs/2608.26434" }
+      { label: "Fidel DOI", href: "https://doi.org/10.1007/s10032-026-00593-7" },
+      { label: "AfriSwitch DOI", href: "https://doi.org/10.48550/arXiv.2608.26434" }
     ]
   },
   {
@@ -62,14 +62,18 @@ window.NEWS = [
     tag: "Conference",
     title: "IJCNLP–AACL 2025",
     text: "Gave an oral presentation (main) and two posters (main + Findings) at <strong>IJCNLP–AACL 2025</strong>.",
-    links: [{ label: "arXiv", href: "https://arxiv.org/abs/2511.14255" }]
+    links: [
+      { label: "Main DOI", href: "https://doi.org/10.18653/v1/2025.ijcnlp-long.190" },
+      { label: "Findings DOI", href: "https://doi.org/10.18653/v1/2025.findings-ijcnlp.127" }
+    ]
   },
   {
     date: "Oct 2025",
     icon: "fa-eye",
     tag: "Conference",
     title: "ICCV 2025 Workshops",
-    text: "Presented <em>TSANet</em> (unified face attack detection) at the <strong>ICCV 2025</strong> workshops in Honolulu, Hawaii."
+    text: "Presented <em>TSANet</em> (unified face attack detection) at the <strong>ICCV 2025</strong> workshops in Honolulu, Hawaii.",
+    links: [{ label: "DOI", href: "https://doi.org/10.1109/ICCVW69036.2025.00347" }]
   },
   {
     date: "Fall 2025",
@@ -90,13 +94,15 @@ window.NEWS = [
     icon: "fa-scale-balanced",
     tag: "Publication",
     title: "ICLR 2025 Workshop",
-    text: "Work on quantifying and mitigating selection bias in LLMs presented at an <strong>ICLR 2025</strong> workshop."
+    text: "Work on quantifying and mitigating selection bias in LLMs presented at an <strong>ICLR 2025</strong> workshop.",
+    links: [{ label: "OpenReview", href: "https://openreview.net/forum?id=pndOF7p9iw" }]
   },
   {
     date: "Dec 2024",
     icon: "fa-tower-broadcast",
     tag: "Conference",
     title: "IEEE Globecom 2024",
-    text: "Presented <em>QMOS</em> (LLMs for telecom QA) as an oral at the <strong>IEEE Globecom 2024</strong> workshops."
+    text: "Presented <em>QMOS</em> (LLMs for telecom QA) as an oral at the <strong>IEEE Globecom 2024</strong> workshops.",
+    links: [{ label: "DOI", href: "https://doi.org/10.1109/GCWkshp64532.2024.11100592" }]
   }
 ];
