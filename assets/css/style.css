@@ -51,6 +51,7 @@ a:hover { color: var(--accent-hover); }
 h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; color: var(--text-strong); }
 h1 { font-family: var(--font-serif); font-size: 2.25rem; margin: 0 0 0.35rem; font-weight: 700; letter-spacing: -0.025em; }
 h1 strong { font-weight: 700; }
+h2 i { color: var(--accent); font-size: 0.9em; margin-right: 0.2em; }
 h2 {
   font-size: 1.3rem;
   margin: 2.5rem 0 1.1rem;
@@ -630,3 +631,44 @@ footer {
 body { animation: fadeIn 0.5s ease-in; }
 @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+
+/* ---------- Header on scroll ---------- */
+.navbar { transition: box-shadow 0.25s ease, background 0.25s ease; }
+.navbar.scrolled { box-shadow: 0 6px 24px -8px rgba(15, 23, 42, 0.18); }
+.navbar .container { transition: padding 0.25s ease; }
+.navbar.scrolled .container { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+
+/* ---------- Interest pills with icons ---------- */
+.interests li i { font-size: 0.72rem; margin-right: 0.25rem; opacity: 0.9; }
+.pub-links a i { font-size: 0.7rem; margin-right: 0.25rem; color: var(--accent); }
+.pub-links a:hover i { color: inherit; }
+.callout .cta-buttons a i { margin-right: 0.3rem; }
+.callout .cta-buttons a.alt:hover { background: #fff; color: #2563eb; }
+
+/* ---------- Card accent on About ---------- */
+.card-section { border-top: 3px solid var(--accent); }
+
+/* ---------- Highlights ticker ---------- */
+.ticker-hint { font-size: 0.78rem; color: var(--text-muted); margin: -0.4rem 0 0.7rem; }
+.ticker {
+  position: relative;
+  height: 330px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+}
+.ticker .news { border: none; box-shadow: none; border-radius: 0; }
+.ticker.running .ticker-track { animation: tickerScroll var(--ticker-dur, 40s) linear infinite; }
+.ticker.running:hover .ticker-track,
+.ticker.running:focus-within .ticker-track { animation-play-state: paused; }
+@keyframes tickerScroll { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+.ticker.static { overflow-y: auto; -webkit-mask-image: none; mask-image: none; }
+
+/* ---------- Scroll reveal ---------- */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } .ticker.running .ticker-track { animation: none; } }

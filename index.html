@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
 </head>
@@ -43,16 +44,16 @@
     <div class="hero-text">
       <h1>Gabrial Zencha Ashungafac</h1>
       <div class="hero-subtitle">Machine Learning Researcher · Speech &amp; Language</div>
-      <p class="affiliation">Research Associate, Carnegie Mellon University Africa (Upanzi Lab)<span class="bullet-sep">•</span>Research Scientist, Intron Health</p>
-      <p class="highlight-line">MSc in Engineering Artificial Intelligence, Carnegie Mellon University · Kigali, Rwanda</p>
+      <p class="affiliation"><i class="fas fa-university"></i> Research Associate, Carnegie Mellon University Africa (Upanzi Lab)<span class="bullet-sep">•</span> Research Scientist, Intron Health</p>
+      <p class="highlight-line"><i class="fas fa-graduation-cap"></i> MSc in Engineering Artificial Intelligence, Carnegie Mellon University · Kigali, Rwanda</p>
       <ul class="interests" aria-label="Research interests">
-        <li>Speech recognition</li>
-        <li>Multilingual &amp; low-resource NLP</li>
-        <li>Multilingual LLMs</li>
-        <li>Code-switching</li>
-        <li>Robustness to distribution shift</li>
-        <li>Signal processing</li>
-        <li>Evaluation &amp; uncertainty</li>
+        <li><i class="fas fa-microphone-lines"></i> Speech recognition</li>
+        <li><i class="fas fa-language"></i> Multilingual &amp; low-resource NLP</li>
+        <li><i class="fas fa-brain"></i> Multilingual LLMs</li>
+        <li><i class="fas fa-shuffle"></i> Code-switching</li>
+        <li><i class="fas fa-shield-halved"></i> Robustness to distribution shift</li>
+        <li><i class="fas fa-wave-square"></i> Signal processing</li>
+        <li><i class="fas fa-chart-line"></i> Evaluation &amp; uncertainty</li>
       </ul>
       <div class="social">
         <a href="mailto:gzenchaa@andrew.cmu.edu" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
@@ -64,7 +65,7 @@
 
   <!-- ===== About ===== -->
   <section class="card-section" id="about">
-    <h2>About</h2>
+    <h2><i class="fas fa-id-badge"></i> About</h2>
     <p>
         I am a machine learning researcher at the
         <a href="https://www.africa.engineering.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University Africa</a>
@@ -94,8 +95,56 @@
       </p>
   </section>
 
+  <!-- ===== Selected publications ===== -->
+  <h2><i class="fas fa-book-open"></i> Recent Publications</h2>
+  <ol class="pubs">
+    <li class="pub">
+      <div><span class="badge">IJCNLP-AACL</span></div>
+      <div>
+        <span class="title">AfriSpeech-MultiBench: A Verticalized Multidomain Multicountry Benchmark Suite for African-Accented English ASR</span>
+        <span class="authors"><span class="me">Gabrial Zencha Ashungafac</span>, Mardhiyah Sanni, Busayo Awobade, Alex Gichamba, Tobi Olatunji</span>
+        <span class="venue">IJCNLP–AACL (Main), 2025 · Oral</span>
+        <div class="pub-links">
+          <a href="https://doi.org/10.18653/v1/2025.ijcnlp-long.190" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>
+          <a href="https://arxiv.org/abs/2511.14255" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> arXiv</a>
+          <a href="https://huggingface.co/collections/intronhealth/afrispeechmultibench" target="_blank" rel="noopener"><i class="fas fa-database"></i> Data</a>
+        </div>
+      </div>
+    </li>
+    <li class="pub">
+      <div><span class="badge preprint">PREPRINT</span></div>
+      <div>
+        <span class="title">AfriSwitch: A Benchmark for In-the-Wild African Code-Switched Speech Recognition</span>
+        <span class="authors"><span class="me">Gabrial Zencha Ashungafac</span>, Busayo Awobade, Tobi Olatunji</span>
+        <span class="venue">arXiv preprint, 2026</span>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2608.26434" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> arXiv</a> <a href="https://huggingface.co/datasets/intronhealth/AfriSwitch" target="_blank" rel="noopener"><i class="fas fa-database"></i> Data</a></div>
+      </div>
+    </li>
+    <li class="pub">
+      <div><span class="badge">INTERSPEECH</span></div>
+      <div>
+        <span class="title">AfriVox-v2: A Domain-Verticalized Benchmark for In-the-Wild African Speech Recognition</span>
+        <span class="authors">Busayo Awobade, <span class="me">Gabrial Zencha Ashungafac</span>, Oluwatoni Otokiti, Tobi Olatunji</span>
+        <span class="venue">Interspeech, 2026 · Oral presentation</span>
+        <div class="pub-links"><a href="https://www.isca-archive.org/interspeech_2026/awobade26_interspeech.html" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a> <a href="https://arxiv.org/abs/2605.03590" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> arXiv</a> <a href="https://huggingface.co/datasets/intronhealth/afrivox-v2" target="_blank" rel="noopener"><i class="fas fa-database"></i> Data</a></div>
+      </div>
+    </li>
+    <li class="pub">
+      <div><span class="badge">IJCNLP-AACL</span></div>
+      <div>
+        <span class="title">Quantifying and Mitigating Selection Bias in LLMs: A Transferable LoRA Fine-Tuning and Efficient Majority Voting Approach</span>
+        <span class="authors">Blessed Guda, Lawrence Francis, <span class="me">Gabrial Zencha Ashungafac</span>, Carlee Joe-Wong, Moise Busogi</span>
+        <span class="venue">Findings of IJCNLP–AACL, 2025</span>
+        <div class="pub-links"><a href="https://aclanthology.org/2025.findings-ijcnlp.127/" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> ACL</a> <a href="https://arxiv.org/abs/2511.21709" target="_blank" rel="noopener"><i class="fas fa-file-lines"></i> arXiv</a></div>
+      </div>
+    </li>
+  </ol>
+  <p style="margin-top:1rem"><a href="publications.html"><strong>View all publications →</strong></a></p>
+
   <!-- ===== News ===== -->
-  <h2>Recent Highlights</h2>
+  <h2><i class="fas fa-bolt"></i> Recent Highlights</h2>
+  <p class="ticker-hint">Hover to pause</p>
+  <div class="ticker" id="ticker"><div class="ticker-track">
   <table class="news">
     <tr><td class="date">Dec 2026</td><td>Started reviewing for the <strong>EACL 2027 Student Research Workshop</strong>.</td></tr>
     <tr><td class="date">Oct 2026</td><td>Taught <em>Explainability and Interpretability of Machine Learning Systems</em> at the <a href="https://dit.sn/" target="_blank" rel="noopener">Dakar Institute of Technology (DIT)</a>, Senegal, and gave a seminar on data-efficient &amp; resource-constrained AI in Africa.</td></tr>
@@ -109,64 +158,19 @@
     <tr><td class="date">Apr 2025</td><td>Work on quantifying and mitigating selection bias in LLMs presented at an <strong>ICLR 2025</strong> workshop.</td></tr>
     <tr><td class="date">Dec 2024</td><td>Presented <em>QMOS</em> (LLMs for telecom QA) as an oral at the <strong>IEEE Globecom 2024</strong> workshops.</td></tr>
   </table>
-
-  <!-- ===== Selected publications ===== -->
-  <h2>Selected Publications</h2>
-  <ol class="pubs">
-    <li class="pub">
-      <div><span class="badge">IJCNLP-AACL</span></div>
-      <div>
-        <span class="title">AfriSpeech-MultiBench: A Verticalized Multidomain Multicountry Benchmark Suite for African-Accented English ASR</span>
-        <span class="authors"><span class="me">Gabrial Zencha Ashungafac</span>, Mardhiyah Sanni, Busayo Awobade, Alex Gichamba, Tobi Olatunji</span>
-        <span class="venue">IJCNLP–AACL (Main), 2025 · Oral</span>
-        <div class="pub-links">
-          <a href="https://doi.org/10.18653/v1/2025.ijcnlp-long.190" target="_blank" rel="noopener">DOI</a>
-          <a href="https://arxiv.org/abs/2511.14255" target="_blank" rel="noopener">arXiv</a>
-          <a href="https://huggingface.co/collections/intronhealth/afrispeechmultibench" target="_blank" rel="noopener">Data</a>
-        </div>
-      </div>
-    </li>
-    <li class="pub">
-      <div><span class="badge preprint">PREPRINT</span></div>
-      <div>
-        <span class="title">AfriSwitch: A Benchmark for In-the-Wild African Code-Switched Speech Recognition</span>
-        <span class="authors"><span class="me">Gabrial Zencha Ashungafac</span>, Busayo Awobade, Tobi Olatunji</span>
-        <span class="venue">arXiv preprint, 2026</span>
-        <div class="pub-links"><a href="https://arxiv.org/abs/2608.26434" target="_blank" rel="noopener">arXiv</a> <a href="https://huggingface.co/datasets/intronhealth/AfriSwitch" target="_blank" rel="noopener">Data</a></div>
-      </div>
-    </li>
-    <li class="pub">
-      <div><span class="badge">INTERSPEECH</span></div>
-      <div>
-        <span class="title">AfriVox-v2: A Domain-Verticalized Benchmark for In-the-Wild African Speech Recognition</span>
-        <span class="authors">Busayo Awobade, <span class="me">Gabrial Zencha Ashungafac</span>, Oluwatoni Otokiti, Tobi Olatunji</span>
-        <span class="venue">Interspeech, 2026 · Oral presentation</span>
-        <div class="pub-links"><a href="https://www.isca-archive.org/interspeech_2026/awobade26_interspeech.html" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2605.03590" target="_blank" rel="noopener">arXiv</a> <a href="https://huggingface.co/datasets/intronhealth/afrivox-v2" target="_blank" rel="noopener">Data</a></div>
-      </div>
-    </li>
-    <li class="pub">
-      <div><span class="badge">IJCNLP-AACL</span></div>
-      <div>
-        <span class="title">Quantifying and Mitigating Selection Bias in LLMs: A Transferable LoRA Fine-Tuning and Efficient Majority Voting Approach</span>
-        <span class="authors">Blessed Guda, Lawrence Francis, <span class="me">Gabrial Zencha Ashungafac</span>, Carlee Joe-Wong, Moise Busogi</span>
-        <span class="venue">Findings of IJCNLP–AACL, 2025</span>
-        <div class="pub-links"><a href="https://aclanthology.org/2025.findings-ijcnlp.127/" target="_blank" rel="noopener">ACL</a> <a href="https://arxiv.org/abs/2511.21709" target="_blank" rel="noopener">arXiv</a></div>
-      </div>
-    </li>
-  </ol>
-  <p style="margin-top:1rem"><a href="publications.html"><strong>View all publications →</strong></a></p>
+  </div></div>
 
   <!-- ===== Seeking / Contact ===== -->
   <section class="callout" id="contact">
-    <h2>Seeking PhD &amp; Research Opportunities</h2>
-    <p><strong>I am looking for my next research position: a PhD starting Fall 2027, or a research scientist role in speech and language.</strong></p>
-    <p>In either setting, I want to move from measuring where speech and language models fail on under-resourced languages
+    <h2>Seeking PhD Opportunities</h2>
+    <p><strong>I am applying for a PhD starting Fall 2027, focused on speech and language technology.</strong></p>
+    <p>I want to move from measuring where speech and language models fail on under-resourced languages
           to fixing those failures: robust representations under accent, domain, and language shift, data-efficient adaptation
           to new languages and varieties, and calibrated uncertainty, for ASR systems and multilingual LLMs alike. <a href="research.html">More on my research interests →</a></p>
     <p>Email is the best way to reach me. I am always happy to talk about speech technology for under-resourced languages, research collaborations, or mentoring students starting out in ML. I speak English and French.</p>
     <div class="cta-buttons">
-      <a href="cv.html">View CV</a>
-      <a class="alt" href="mailto:gzenchaa@andrew.cmu.edu">Contact Me</a>
+      <a href="cv.html"><i class="fas fa-file-lines"></i> View CV</a>
+      <a class="alt" href="mailto:gzenchaa@andrew.cmu.edu"><i class="fas fa-envelope"></i> Contact Me</a>
       <a class="alt" href="research.html">Research Interests</a>
     </div>
   </section>

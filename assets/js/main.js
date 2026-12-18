@@ -61,3 +61,49 @@ document.querySelectorAll(".year").forEach(function (el) {
     a.classList.toggle("visible", window.scrollY > 400);
   }, { passive: true });
 })();
+
+// Header shadow on scroll
+(function () {
+  var nav = document.querySelector(".navbar");
+  if (!nav) return;
+  function f() { nav.classList.toggle("scrolled", window.scrollY > 8); }
+  f();
+  window.addEventListener("scroll", f, { passive: true });
+})();
+
+// Close mobile menu on link click / Escape / outside click
+(function () {
+  var toggle = document.getElementById("nav-toggle");
+  var links = document.getElementById("nav-links");
+  if (!toggle || !links) return;
+  function close() { links.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+  links.addEventListener("click", function (e) { if (e.target.closest("a")) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  document.addEventListener("click", function (e) { if (!e.target.closest(".navbar")) close(); });
+})();
+
+// Scroll-reveal for cards and sections
+(function () {
+  var els = document.querySelectorAll(".card-section, .pub, .cv-item, .card, .callout, .hero");
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.08 });
+  els.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
+})();
+
+// Highlights ticker: seamless vertical loop, pauses on hover
+(function () {
+  var ticker = document.getElementById("ticker");
+  if (!ticker) return;
+  var track = ticker.querySelector(".ticker-track");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ticker.classList.add("static"); return; }
+  var clone = track.firstElementChild.cloneNode(true);
+  clone.setAttribute("aria-hidden", "true");
+  track.appendChild(clone);
+  var half = track.scrollHeight / 2;
+  ticker.style.setProperty("--ticker-dur", Math.max(20, half / 28) + "s");
+  ticker.classList.add("running");
+})();
