@@ -11,7 +11,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23b5121b'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>GZ</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=JetBrains+Mono&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
 </head>
@@ -26,7 +26,7 @@
       <li><a href="research.html">research</a></li>
       <li><a href="teaching.html">teaching</a></li>
       <li><a href="blog/index.html">blog</a></li>
-      <li><a href="cv.html">cv</a></li>
+      <li><a href="cv.html">CV</a></li>
       <li><button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></li>
     </ul>
     <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -35,40 +35,16 @@
 
 <main class="container page">
 
-  <!-- ===== About ===== -->
-  <section class="about">
-    <div>
-      <h1><strong>Gabrial</strong> Zencha Ashungafac</h1>
-      <div class="subtitle">Research Associate, Carnegie Mellon University Africa &nbsp;·&nbsp; Research Scientist, Intron Health</div>
-
-      <p>
-        I am a machine learning researcher at the
-        <a href="https://www.africa.engineering.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University Africa</a>
-        (Upanzi Lab) in Kigali, Rwanda, and a research scientist at
-        <a href="https://www.intron.io/" target="_blank" rel="noopener">Intron Health</a>.
-        I work on <strong>speech and language technology for African and other under-resourced languages</strong>, and more broadly on
-        <strong>how speech and language models behave under distribution shift</strong>: accents, code-switching, noisy real-world
-        audio, unseen languages, and specialised domains such as health, law, and finance.
-      </p>
-      <p>
-        I have led the benchmarks <em>AfriSpeech-MultiBench</em> (IJCNLP–AACL 2025, oral) and <em>AfriSwitch</em>, co-developed
-        <em>AfriVox-v2</em> (Interspeech 2026), evaluated 19 open-source and proprietary ASR systems, and built a production
-        African-accented English ASR system that outperforms them, then extended it to 25+ African languages, including
-        code-switched speech. I am now working on spoken question answering.
-        Alongside speech, I have worked on the <strong>reliability of large language models</strong> (selection bias,
-        domain adaptation) and on <strong>robust computer vision</strong> (face anti-spoofing, Amharic OCR).
-      </p>
-      <p>
-        I care as much about teaching as research: I have volunteered as a TA every semester since 2024, lectured at CMU and
-        the Dakar Institute of Technology, and I am a member of <a href="https://www.masakhane.io/" target="_blank" rel="noopener">Masakhane</a>, Africa's largest NLP community.
-        Long term, I want to lead a research group, in academia or industry, and train the next generation of African researchers.
-      </p>
-      <p>
-        My background is in signal processing and stochastic modeling, and I approach speech as a signal first. I hold an MSc in Engineering Artificial Intelligence from
-        Carnegie Mellon University and a BSc in Computer Engineering (Higher Honors) from TED University, Ankara.
-        My work has appeared at Interspeech, IJCNLP–AACL, ICCV Workshops, ICLR Workshops, and IEEE Globecom.
-      </p>
-
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-avatar-frame">
+      <img class="hero-avatar" src="assets/img/profile.jpg" alt="Portrait of Gabrial Zencha Ashungafac" width="175" height="175">
+    </div>
+    <div class="hero-text">
+      <h1>Gabrial Zencha Ashungafac</h1>
+      <div class="hero-subtitle">Machine Learning Researcher · Speech &amp; Language</div>
+      <p class="affiliation">Research Associate, Carnegie Mellon University Africa (Upanzi Lab)<span class="bullet-sep">•</span>Research Scientist, Intron Health</p>
+      <p class="highlight-line">MSc in Engineering Artificial Intelligence, Carnegie Mellon University · Kigali, Rwanda</p>
       <ul class="interests" aria-label="Research interests">
         <li>Speech recognition</li>
         <li>Multilingual &amp; low-resource NLP</li>
@@ -78,35 +54,48 @@
         <li>Signal processing</li>
         <li>Evaluation &amp; uncertainty</li>
       </ul>
-
-      <div class="callout">
-        <p>
-          <strong>I am looking for my next research position: a PhD starting Fall 2027, or a research scientist role in speech and language.</strong>
-          In either setting, I want to move from measuring where speech and language models fail on under-resourced languages
-          to fixing those failures: robust representations under accent, domain, and language shift, data-efficient adaptation
-          to new languages and varieties, and calibrated uncertainty, for ASR systems and multilingual LLMs alike. <a href="research.html">More on my research interests →</a>
-          If you think our interests align, I would love to <a href="mailto:gzenchaa@andrew.cmu.edu">hear from you</a>.
-        </p>
-      </div>
-    </div>
-
-    <aside class="profile">
-      <img src="assets/img/profile.jpg" alt="Portrait of Gabrial Zencha Ashungafac" width="900" height="1125">
-      <div class="address">
-        CMU-Africa, Kigali Innovation City<br>
-        Kigali, Rwanda<br>
-        <a href="mailto:gzenchaa@andrew.cmu.edu">gzenchaa@andrew.cmu.edu</a>
-      </div>
       <div class="social">
         <a href="mailto:gzenchaa@andrew.cmu.edu" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
         <a href="https://scholar.google.com/citations?user=ggKOBtgAAAAJ" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
         <a href="https://github.com/gabrielzencha" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
       </div>
-    </aside>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="card-section" id="about">
+    <h2>About</h2>
+    <p>
+        I am a machine learning researcher at the
+        <a href="https://www.africa.engineering.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University Africa</a>
+        (Upanzi Lab) in Kigali, Rwanda, and a research scientist at
+        <a href="https://www.intron.io/" target="_blank" rel="noopener">Intron Health</a>.
+        I work on <strong>speech and language technology for African and other under-resourced languages</strong>, and more broadly on
+        <strong>how speech and language models behave under distribution shift</strong>: accents, code-switching, noisy real-world
+        audio, unseen languages, and specialised domains such as health, law, and finance.
+      </p>
+    <p>
+        I have led the benchmarks <em>AfriSpeech-MultiBench</em> (IJCNLP–AACL 2025, oral) and <em>AfriSwitch</em>, co-developed
+        <em>AfriVox-v2</em> (Interspeech 2026), evaluated 19 open-source and proprietary ASR systems, and built a production
+        African-accented English ASR system that outperforms them, then extended it to 25+ African languages, including
+        code-switched speech. I am now working on spoken question answering.
+        Alongside speech, I have worked on the <strong>reliability of large language models</strong> (selection bias,
+        domain adaptation) and on <strong>robust computer vision</strong> (face anti-spoofing, Amharic OCR).
+      </p>
+    <p>
+        I care as much about teaching as research: I have volunteered as a TA every semester since 2024, lectured at CMU and
+        the Dakar Institute of Technology, and I am a member of <a href="https://www.masakhane.io/" target="_blank" rel="noopener">Masakhane</a>, Africa's largest NLP community.
+        Long term, I want to lead a research group, in academia or industry, and train the next generation of African researchers.
+      </p>
+    <p>
+        My background is in signal processing and stochastic modeling, and I approach speech as a signal first. I hold an MSc in Engineering Artificial Intelligence from
+        Carnegie Mellon University and a BSc in Computer Engineering (Higher Honors) from TED University, Ankara.
+        My work has appeared at Interspeech, IJCNLP–AACL, ICCV Workshops, ICLR Workshops, and IEEE Globecom.
+      </p>
   </section>
 
   <!-- ===== News ===== -->
-  <h2>news</h2>
+  <h2>Recent Highlights</h2>
   <table class="news">
     <tr><td class="date">Oct 2026</td><td>Taught <em>Explainability and Interpretability of Machine Learning Systems</em> at the <a href="https://dit.sn/" target="_blank" rel="noopener">Dakar Institute of Technology (DIT)</a>, Senegal, and gave a seminar on data-efficient &amp; resource-constrained AI in Africa.</td></tr>
     <tr><td class="date">Oct 2026</td><td>Recognized as an <strong>Outstanding Reviewer</strong> at <strong>EMNLP 2026</strong>. 🏅 <a href="blog/emnlp-2026-outstanding-reviewer.html">[read more]</a></td></tr>
@@ -121,7 +110,7 @@
   </table>
 
   <!-- ===== Selected publications ===== -->
-  <h2><a href="publications.html">selected publications</a></h2>
+  <h2>Selected Publications</h2>
   <ol class="pubs">
     <li class="pub">
       <div><span class="badge">IJCNLP-AACL</span></div>
@@ -149,8 +138,8 @@
       <div><span class="badge">INTERSPEECH</span></div>
       <div>
         <span class="title">AfriVox-v2: A Domain-Verticalized Benchmark for In-the-Wild African Speech Recognition</span>
-        <span class="authors">Busayo Awobade, <span class="me">Gabrial Zencha Ashungafac</span>, Tobi Olatunji</span>
-        <span class="venue">Interspeech, 2026</span>
+        <span class="authors">Busayo Awobade, <span class="me">Gabrial Zencha Ashungafac</span>, Oluwatoni Otokiti, Tobi Olatunji</span>
+        <span class="venue">Interspeech, 2026 · Oral presentation</span>
         <div class="pub-links"><a href="https://www.isca-archive.org/interspeech_2026/awobade26_interspeech.html" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2605.03590" target="_blank" rel="noopener">arXiv</a> <a href="https://huggingface.co/datasets/intronhealth/afrivox-v2" target="_blank" rel="noopener">Data</a></div>
       </div>
     </li>
@@ -164,14 +153,22 @@
       </div>
     </li>
   </ol>
+  <p style="margin-top:1rem"><a href="publications.html"><strong>View all publications →</strong></a></p>
 
-  <!-- ===== Contact ===== -->
-  <h2>contact</h2>
-  <p>
-    Email is the best way to reach me: <a href="mailto:gzenchaa@andrew.cmu.edu">gzenchaa@andrew.cmu.edu</a>.
-    I am always happy to talk about speech technology for under-resourced languages, research collaborations, or mentoring students starting out in ML.
-    I speak English and French.
-  </p>
+  <!-- ===== Seeking / Contact ===== -->
+  <section class="callout" id="contact">
+    <h2>Seeking PhD &amp; Research Opportunities</h2>
+    <p><strong>I am looking for my next research position: a PhD starting Fall 2027, or a research scientist role in speech and language.</strong></p>
+    <p>In either setting, I want to move from measuring where speech and language models fail on under-resourced languages
+          to fixing those failures: robust representations under accent, domain, and language shift, data-efficient adaptation
+          to new languages and varieties, and calibrated uncertainty, for ASR systems and multilingual LLMs alike. <a href="research.html">More on my research interests →</a></p>
+    <p>Email is the best way to reach me. I am always happy to talk about speech technology for under-resourced languages, research collaborations, or mentoring students starting out in ML. I speak English and French.</p>
+    <div class="cta-buttons">
+      <a href="cv.html">View CV</a>
+      <a class="alt" href="mailto:gzenchaa@andrew.cmu.edu">Contact Me</a>
+      <a class="alt" href="research.html">Research Interests</a>
+    </div>
+  </section>
 </main>
 
 <footer>
