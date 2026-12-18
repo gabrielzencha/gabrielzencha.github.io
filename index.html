@@ -8,33 +8,37 @@
   <meta property="og:title" content="Gabrial Zencha Ashungafac">
   <meta property="og:description" content="Machine learning researcher — speech, language, and signal processing.">
   <meta property="og:image" content="assets/img/profile.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23b5121b'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>GZ</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232563eb'/><text x='50' y='67' font-size='48' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='bold'>GZ</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
 </head>
-<body>
+<body class="fade-in">
 
-<nav class="navbar">
+<header class="site-header">
   <div class="container">
-    <a class="brand" href="index.html"><strong>Gabrial</strong> Zencha Ashungafac</a>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html" class="active">about</a></li>
-      <li><a href="publications.html">publications</a></li>
-      <li><a href="research.html">research</a></li>
-      <li><a href="teaching.html">teaching</a></li>
-      <li><a href="blog/index.html">blog</a></li>
-      <li><a href="cv.html">CV</a></li>
-      <li><button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></li>
-    </ul>
-    <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <div class="header-inner">
+      <a class="logo" href="index.html">Gabrial Zencha Ashungafac</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="navbar" id="navbar">
+          <li><a href="index.html" class="active">About</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="cv.html">CV</a></li>
+      </ul>
+    </div>
   </div>
-</nav>
+</header>
 
-<main class="container page">
+<main class="container page home">
 
   <!-- ===== Hero ===== -->
   <section class="hero">
@@ -44,8 +48,16 @@
     <div class="hero-text">
       <h1>Gabrial Zencha Ashungafac</h1>
       <div class="hero-subtitle">Machine Learning Researcher · Speech &amp; Language</div>
-      <p class="affiliation"><i class="fas fa-university"></i> Research Associate, Carnegie Mellon University Africa (Upanzi Lab)<span class="bullet-sep">•</span> Research Scientist, Intron Health</p>
-      <p class="highlight-line"><i class="fas fa-graduation-cap"></i> MSc in Engineering Artificial Intelligence, Carnegie Mellon University · Kigali, Rwanda</p>
+      <p class="affiliation">
+        <i class="fas fa-university"></i>
+        <span>Research Associate, Carnegie Mellon University Africa (Upanzi Lab)</span>
+        <span class="bullet-sep">•</span>
+        <span>Research Scientist, Intron Health</span>
+      </p>
+      <p class="highlight-line">
+        <i class="fas fa-graduation-cap"></i>
+        <span>MSc in Engineering Artificial Intelligence, Carnegie Mellon University</span>
+      </p>
       <ul class="interests" aria-label="Research interests">
         <li><i class="fas fa-microphone-lines"></i> Speech recognition</li>
         <li><i class="fas fa-language"></i> Multilingual &amp; low-resource NLP</li>
@@ -56,48 +68,60 @@
         <li><i class="fas fa-chart-line"></i> Evaluation &amp; uncertainty</li>
       </ul>
       <div class="social">
-        <a href="mailto:gzenchaa@andrew.cmu.edu" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
-        <a href="https://scholar.google.com/citations?user=ggKOBtgAAAAJ" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
-        <a href="https://github.com/gabrielzencha" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="mailto:gzenchaa@andrew.cmu.edu" title="Email: gzenchaa@andrew.cmu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://scholar.google.com/citations?user=ggKOBtgAAAAJ" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://github.com/gabrielzencha" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="cv.html" title="CV" aria-label="CV"><i class="fas fa-file-lines"></i></a>
       </div>
     </div>
   </section>
 
   <!-- ===== About ===== -->
-  <section class="card-section" id="about">
-    <h2><i class="fas fa-id-badge"></i> About</h2>
-    <p>
-        I am a machine learning researcher at the
-        <a href="https://www.africa.engineering.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University Africa</a>
-        (Upanzi Lab) in Kigali, Rwanda, and a research scientist at
-        <a href="https://www.intron.io/" target="_blank" rel="noopener">Intron Health</a>.
-        I work on <strong>speech and language technology for African and other under-resourced languages</strong>, and more broadly on
-        <strong>how speech and language models behave under distribution shift</strong>: accents, code-switching, noisy real-world
-        audio, unseen languages, and specialised domains such as health, law, and finance.
-      </p>
-    <p>
-        I have led the benchmarks <em>AfriSpeech-MultiBench</em> (IJCNLP–AACL 2025, oral) and <em>AfriSwitch</em>, co-developed
-        <em>AfriVox-v2</em> (Interspeech 2026), evaluated 19 open-source and proprietary ASR systems, and built a production
-        African-accented English ASR system that outperforms them, then extended it to 25+ African languages, including
-        code-switched speech. I am now working on spoken question answering.
-        Alongside speech, I have worked on the <strong>reliability of large language models</strong> (selection bias,
-        domain adaptation) and on <strong>robust computer vision</strong> (face anti-spoofing, Amharic OCR).
-      </p>
-    <p>
-        I care as much about teaching as research: I have volunteered as a TA every semester since 2024, lectured at CMU and
-        the Dakar Institute of Technology, and I am a member of <a href="https://www.masakhane.io/" target="_blank" rel="noopener">Masakhane</a>, Africa's largest NLP community.
-        Long term, I want to lead a research group, in academia or industry, and train the next generation of African researchers.
-      </p>
-    <p>
-        My background is in signal processing and stochastic modeling, and I approach speech as a signal first. I hold an MSc in Engineering Artificial Intelligence from
-        Carnegie Mellon University and a BSc in Computer Engineering (Higher Honors) from TED University, Ankara.
-        My work has appeared at Interspeech, IJCNLP–AACL, ICCV Workshops, ICLR Workshops, and IEEE Globecom.
-      </p>
+  <section class="section" id="about">
+    <div class="about-card">
+      <div class="about-card-header">
+        <h2 class="about-card-title"><i class="fas fa-id-badge"></i> About</h2>
+        <span class="about-chip"><i class="fas fa-location-dot"></i> Kigali, Rwanda</span>
+      </div>
+      <div class="about-card-body">
+        <p>
+          I am a machine learning researcher at the
+          <a href="https://www.africa.engineering.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University Africa</a>
+          (Upanzi Lab) in Kigali, Rwanda, and a research scientist at
+          <a href="https://www.intron.io/" target="_blank" rel="noopener">Intron Health</a>.
+          I work on <strong>speech and language technology for African and other under-resourced languages</strong>, and more broadly on
+          <strong>how speech and language models behave under distribution shift</strong>: accents, code-switching, noisy real-world
+          audio, unseen languages, and specialised domains such as health, law, and finance.
+          </p>
+        <p>
+          I have led the benchmarks <em>AfriSpeech-MultiBench</em> (IJCNLP–AACL 2025, oral) and <em>AfriSwitch</em>, co-developed
+          <em>AfriVox-v2</em> (Interspeech 2026), evaluated 19 open-source and proprietary ASR systems, and built a production
+          African-accented English ASR system that outperforms them, then extended it to 25+ African languages, including
+          code-switched speech. I am now working on spoken question answering.
+          Alongside speech, I have worked on the <strong>reliability of large language models</strong> (selection bias,
+          domain adaptation) and on <strong>robust computer vision</strong> (face anti-spoofing, Amharic OCR).
+          </p>
+        <p>
+          I care as much about teaching as research: I have volunteered as a TA every semester since 2024, lectured at CMU and
+          the Dakar Institute of Technology, and I am a member of <a href="https://www.masakhane.io/" target="_blank" rel="noopener">Masakhane</a>, Africa's largest NLP community.
+          Long term, I want to lead a research group, in academia or industry, and train the next generation of African researchers.
+          </p>
+        <p>
+          My background is in signal processing and stochastic modeling, and I approach speech as a signal first. I hold an MSc in Engineering Artificial Intelligence from
+          Carnegie Mellon University and a BSc in Computer Engineering (Higher Honors) from TED University, Ankara.
+          My work has appeared at Interspeech, IJCNLP–AACL, ICCV Workshops, ICLR Workshops, and IEEE Globecom.
+          </p>
+      </div>
+    </div>
   </section>
 
-  <!-- ===== Selected publications ===== -->
-  <h2><i class="fas fa-book-open"></i> Recent Publications</h2>
-  <ol class="pubs">
+  <!-- ===== Recent publications ===== -->
+  <section class="section">
+    <div class="section-head">
+      <h2>Recent Publications</h2>
+      <a class="view-all" href="publications.html"><span>All Publications</span><i class="fas fa-arrow-right"></i></a>
+    </div>
+    <ol class="pubs">
     <li class="pub">
       <div><span class="badge">IJCNLP-AACL</span></div>
       <div>
@@ -139,47 +163,118 @@
       </div>
     </li>
   </ol>
-  <p style="margin-top:1rem"><a href="publications.html"><strong>View all publications →</strong></a></p>
+  </section>
 
-  <!-- ===== News ===== -->
-  <h2><i class="fas fa-bolt"></i> Recent Highlights</h2>
-  <p class="ticker-hint">Hover to pause</p>
-  <div class="ticker" id="ticker"><div class="ticker-track">
-  <table class="news">
-    <tr><td class="date">Dec 2026</td><td>Started reviewing for the <strong>EACL 2027 Student Research Workshop</strong>.</td></tr>
-    <tr><td class="date">Oct 2026</td><td>Taught <em>Explainability and Interpretability of Machine Learning Systems</em> at the <a href="https://dit.sn/" target="_blank" rel="noopener">Dakar Institute of Technology (DIT)</a>, Senegal, and gave a seminar on data-efficient &amp; resource-constrained AI in Africa.</td></tr>
-    <tr><td class="date">Oct 2026</td><td>Recognized as an <strong>Outstanding Reviewer</strong> at <strong>EMNLP 2026</strong>. 🏅 <a href="blog/emnlp-2026-outstanding-reviewer.html">[read more]</a></td></tr>
-    <tr><td class="date">Sep 2026</td><td><em>AfriVox-v2</em>, a domain-verticalized benchmark for in-the-wild African speech recognition, published at <strong>Interspeech 2026</strong>. 🎉</td></tr>
-    <tr><td class="date">2026</td><td><em>Fidel</em>, a large-scale Amharic OCR dataset, accepted to <strong>IJDAR</strong>. <em>AfriSwitch</em> preprint released.</td></tr>
-    <tr><td class="date">Dec 2025</td><td>Gave an oral presentation (main) and two posters (main + Findings) at <strong>IJCNLP–AACL 2025</strong>.</td></tr>
-    <tr><td class="date">Oct 2025</td><td>Presented <em>TSANet</em> (unified face attack detection) at the <strong>ICCV 2025</strong> workshops in Honolulu, Hawaii. 🌺</td></tr>
-    <tr><td class="date">Fall 2025</td><td>Lectured on <em>Time-to-Predict Rare Events</em> in CMU's Machine Learning for Signal Processing course.</td></tr>
-    <tr><td class="date">May 2025</td><td>Joined <strong>Intron Health</strong> as a Research Scientist working on African speech recognition.</td></tr>
-    <tr><td class="date">Apr 2025</td><td>Work on quantifying and mitigating selection bias in LLMs presented at an <strong>ICLR 2025</strong> workshop.</td></tr>
-    <tr><td class="date">Dec 2024</td><td>Presented <em>QMOS</em> (LLMs for telecom QA) as an oral at the <strong>IEEE Globecom 2024</strong> workshops.</td></tr>
-  </table>
-  </div></div>
+  <!-- ===== Selected projects ===== -->
+  <section class="section">
+    <div class="section-head">
+      <h2>Selected Projects</h2>
+      <a class="view-all" href="research.html"><span>Research &amp; Resources</span><i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="projects-grid">
 
-  <!-- ===== Seeking / Contact ===== -->
-  <section class="callout" id="contact">
-    <h2>Seeking PhD Opportunities</h2>
-    <p><strong>I am applying for a PhD starting Fall 2027, focused on speech and language technology.</strong></p>
-    <p>I want to move from measuring where speech and language models fail on under-resourced languages
-          to fixing those failures: robust representations under accent, domain, and language shift, data-efficient adaptation
-          to new languages and varieties, and calibrated uncertainty, for ASR systems and multilingual LLMs alike. <a href="research.html">More on my research interests →</a></p>
-    <p>Email is the best way to reach me. I am always happy to talk about speech technology for under-resourced languages, research collaborations, or mentoring students starting out in ML. I speak English and French.</p>
+      <article class="project-item">
+        <div class="project-thumb" aria-hidden="true">
+          <i class="fas fa-microphone-lines"></i>
+          <span>100+ accents · 10+ countries · 7 domains</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title"><a href="https://huggingface.co/collections/intronhealth/afrispeechmultibench" target="_blank" rel="noopener">AfriSpeech-MultiBench: African-Accented English ASR Benchmark</a></h3>
+          <p class="project-meta"><a href="https://arxiv.org/abs/2511.14255" target="_blank" rel="noopener">Paper</a> · <a href="https://huggingface.co/collections/intronhealth/afrispeechmultibench" target="_blank" rel="noopener">Hugging Face</a> · 2025</p>
+          <p class="project-desc">Evaluation suite for African-accented English speech recognition across 100+ accents, 10+ countries and seven domains. Oral presentation at IJCNLP–AACL 2025.</p>
+          <div class="project-tags"><span class="tag">ASR</span><span class="tag">Benchmark</span><span class="tag">Accents</span><span class="tag">Hugging Face</span></div>
+        </div>
+      </article>
+
+      <article class="project-item">
+        <div class="project-thumb thumb-teal" aria-hidden="true">
+          <i class="fas fa-shuffle"></i>
+          <span>Real, spontaneous code-switched speech</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title"><a href="https://huggingface.co/datasets/intronhealth/AfriSwitch" target="_blank" rel="noopener">AfriSwitch: In-the-Wild Code-Switched Speech Benchmark</a></h3>
+          <p class="project-meta"><a href="https://arxiv.org/abs/2608.26434" target="_blank" rel="noopener">arXiv</a> · <a href="https://huggingface.co/datasets/intronhealth/AfriSwitch" target="_blank" rel="noopener">Dataset</a> · 2026</p>
+          <p class="project-desc">Benchmark for African code-switched speech recognition, built from real, spontaneous speech annotated at each switch rather than synthetic code-switched sentences.</p>
+          <div class="project-tags"><span class="tag">Code-switching</span><span class="tag">ASR</span><span class="tag">Benchmark</span></div>
+        </div>
+      </article>
+
+      <article class="project-item">
+        <div class="project-thumb thumb-indigo" aria-hidden="true">
+          <i class="fas fa-wave-square"></i>
+          <span>Domain-verticalized · in the wild</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title"><a href="https://huggingface.co/datasets/intronhealth/afrivox-v2" target="_blank" rel="noopener">AfriVox-v2: In-the-Wild African Speech Recognition</a></h3>
+          <p class="project-meta"><a href="https://www.isca-archive.org/interspeech_2026/awobade26_interspeech.html" target="_blank" rel="noopener">Paper</a> · <a href="https://huggingface.co/datasets/intronhealth/afrivox-v2" target="_blank" rel="noopener">Dataset</a> · 2026</p>
+          <p class="project-desc">Domain-verticalized benchmark for in-the-wild African speech recognition. Published at Interspeech 2026 as an oral presentation.</p>
+          <div class="project-tags"><span class="tag">ASR</span><span class="tag">Benchmark</span><span class="tag">Domains</span></div>
+        </div>
+      </article>
+
+      <article class="project-item">
+        <div class="project-thumb thumb-slate" aria-hidden="true">
+          <i class="fas fa-font"></i>
+          <span>Sentence-level Amharic OCR</span>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title"><a href="https://huggingface.co/datasets/upanzi/fidel-dataset" target="_blank" rel="noopener">Fidel: Large-Scale Amharic OCR Dataset</a></h3>
+          <p class="project-meta"><a href="https://doi.org/10.1007/s10032-026-00593-7" target="_blank" rel="noopener">Paper</a> · <a href="https://huggingface.co/datasets/upanzi/fidel-dataset" target="_blank" rel="noopener">Dataset</a> · 2026</p>
+          <p class="project-desc">Large-scale, sentence-level OCR dataset for Amharic, an under-resourced script. Published in the International Journal on Document Analysis and Recognition (IJDAR).</p>
+          <div class="project-tags"><span class="tag">OCR</span><span class="tag">Amharic</span><span class="tag">Dataset</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== Recent highlights (built from assets/js/news.js) ===== -->
+  <section class="section highlights-section">
+    <div class="section-head">
+      <div>
+        <h2>Recent Highlights</h2>
+        <span class="ticker-hint"><i class="fas fa-pause-circle"></i> Hover to pause</span>
+      </div>
+      <a class="view-all" href="news.html"><span>All News &amp; Updates</span><i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="highlights-wrapper">
+      <div class="highlights-track" id="highlights-track"></div>
+    </div>
+  </section>
+
+  <!-- ===== PhD call to action ===== -->
+  <section class="cta-card" id="contact">
+    <h2 class="cta-title">Seeking PhD Opportunities</h2>
+    <div class="cta-chips">
+      <span class="cta-chip"><i class="fas fa-microphone-lines"></i> Robust speech recognition</span>
+      <span class="cta-chip"><i class="fas fa-language"></i> Multilingual &amp; low-resource NLP</span>
+      <span class="cta-chip"><i class="fas fa-brain"></i> Multilingual LLMs</span>
+    </div>
+    <p>
+      I am applying to <strong>PhD programs starting Fall 2027</strong>. I want to move from measuring where speech and language
+      models fail on under-resourced languages to fixing those failures: robust representations under accent, domain, and
+      language shift, data-efficient adaptation to new languages and varieties, and calibrated uncertainty, for ASR systems
+      and multilingual LLMs alike.
+    </p>
+    <p class="cta-note">Email is the best way to reach me. I am always happy to talk about speech technology for under-resourced languages, research collaborations, or mentoring students starting out in ML. I speak English and French.</p>
     <div class="cta-buttons">
-      <a href="cv.html"><i class="fas fa-file-lines"></i> View CV</a>
-      <a class="alt" href="mailto:gzenchaa@andrew.cmu.edu"><i class="fas fa-envelope"></i> Contact Me</a>
-      <a class="alt" href="research.html">Research Interests</a>
+      <a href="cv.html" class="btn btn-primary"><i class="fas fa-file-lines"></i> View CV</a>
+      <a href="research.html" class="btn btn-secondary"><i class="fas fa-book"></i> View Research</a>
+      <a href="mailto:gzenchaa@andrew.cmu.edu" class="btn btn-secondary"><i class="fas fa-envelope"></i> Contact Me</a>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="container">© <span class="year">2026</span> Gabrial Zencha Ashungafac · Hosted on GitHub Pages</div>
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span class="year">2026</span> Gabrial Zencha Ashungafac • Last Updated: December 2026</p>
+    <p>Hosted on GitHub Pages</p>
+  </div>
 </footer>
 
+<a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+<script src="assets/js/news.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
